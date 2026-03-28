@@ -1,0 +1,16 @@
+Task ID: 7
+Title: Session Manager with Auto-Cleanup & Activity Score
+
+Description:
+This task simulates a backend session manager system where sessions expire after inactivity.
+Each session tracks activity score and supports ranking.
+
+Key Concepts:
+- HashMap usage
+- Lazy cleanup of expired sessions
+- Sorting with multiple conditions
+- Real-world backend system design
+
+Tech Stack:
+- Python 3.12
+- pytest for testing

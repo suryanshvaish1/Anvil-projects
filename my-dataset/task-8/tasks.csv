@@ -1,0 +1,10 @@
+operation,path,value
+mkdir,/a,
+mkdir,/a/b,
+addContentToFile,/a/b/file1.txt,hello
+readContentFromFile,/a/b/file1.txt,
+addContentToFile,/a/b/file1.txt, world
+readContentFromFile,/a/b/file1.txt,
+ls,/,
+ls,/a,
+ls,/a/b,

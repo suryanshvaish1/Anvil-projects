@@ -1,0 +1,10 @@
+user_id,timestamp,action
+user1,1700000000,request
+user1,1700000001,request
+user1,1700000002,request
+user1,1700000003,request
+user2,1700000000,request
+user2,1700000005,request
+user3,1700000010,request
+user1,1700000015,request
+user2,1700000020,request
